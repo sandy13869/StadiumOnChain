@@ -32,5 +32,11 @@
     "vite": "^7.0.0"
   },
   "author": "Sandy13869",
-  "license": "MIT"
+  "license": "MIT",
+  "overrides": {
+    "zod": "^4.6.7",
+    "uuid": "^11.1.1",
+    "decode-uri-component": "^0.5.1",
+    "ws": "^8.23.0"
+  }
 }
